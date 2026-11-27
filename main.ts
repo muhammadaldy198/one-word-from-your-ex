@@ -1,6 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 // One word, no trailing newline: the entry is the word itself.
+// Secondhand: handed down, never quite yours.
 const WORD = "Secondhand";
 const outDir = "/output";
 const target = `${outDir}/entry.txt`;
